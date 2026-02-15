@@ -9,7 +9,7 @@ import numpy as np
 from particle_filter import ParticleFilter
 
 # --- CONFIGURATION ---
-MAP_FILE = "warehouse_map.txt"
+MAP_FILE = "maze_realistic.txt"
 START_POS = (1, 1)    # (Row, Col)
 GOAL_POS = (8, 18)    # (Row, Col) - Updated for bigger map
 PARTICLE_COUNT = 500

@@ -7,7 +7,7 @@ import pandas as pd
 from typing import List, Tuple, Optional, Dict
 
 # --- CONFIGURATION ---
-MAP_FILE = "warehouse_map.txt"
+MAP_FILE = "maze_realistic.txt"
 ROBOT_URDF = "husky/husky.urdf"
 PLANE_URDF = "plane.urdf"
 CUBE_URDF = "cube.urdf"
