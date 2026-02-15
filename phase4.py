@@ -7,6 +7,10 @@ import heapq
 import numpy as np
 import pandas as pd
 from typing import List, Tuple, Optional, Dict
+from generate_map import generate_map
+
+# Auto-generate map
+generate_map()
 
 # ==============================================================================
 # 1. CONFIGURATION & CONSTANTS

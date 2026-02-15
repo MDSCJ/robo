@@ -77,15 +77,15 @@ class SimulationLayer:
 
     def _spawn_robot(self, pos: List[float]):
         """Loads the Husky robot."""
-        # SIZE FIX: globalScaling=0.5
-        self.robot_id = p.loadURDF("husky/husky.urdf", pos, p.getQuaternionFromEuler([0, 0, 0]), globalScaling=0.5)
+        # SIZE FIX: globalScaling=0.4
+        self.robot_id = p.loadURDF("husky/husky.urdf", pos, p.getQuaternionFromEuler([0, 0, 0]), globalScaling=0.4)
 
     def move_robot(self, v: float, w: float):
         """
         Controls robot velocity.
         """
-        # Husky is 4-wheel skid steer. Scaled by 0.5.
-        width = 0.5 * 0.5 
+        # Husky is 4-wheel skid steer. Scaled by 0.4.
+        width = 0.5 * 0.4
         
         left_vel = v - w * width
         right_vel = v + w * width

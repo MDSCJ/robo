@@ -3,6 +3,10 @@ import numpy as np
 import time
 from simulation_layer import SimulationLayer
 from particle_filter import ParticleFilter
+from generate_map import generate_map
+
+# Auto-generate map
+generate_map()
 
 class ExperimentRunner:
     """
@@ -43,7 +47,7 @@ class ExperimentRunner:
                 if current_time < 5.0:
                     v, w = 1.0, 0.0 # Straight
                 elif current_time < 7.0:
-                    v, w = 0.0, 1.57 # Turn 90 deg (approx)
+                    v, w = 0.0, 2.87 # Turn 90 deg (approx)
                 else:
                     v, w = 1.0, 0.5 # Curve
                 
